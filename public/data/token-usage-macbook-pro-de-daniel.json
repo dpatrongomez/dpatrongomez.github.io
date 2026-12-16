@@ -2583,5 +2583,71 @@
     "reasoning": 85680,
     "cacheRead": 131041792,
     "cacheWrite": 0
+  },
+  {
+    "day": "2026-12-15",
+    "model": "deepseek-v4.1-flash-free",
+    "provider": "opencode",
+    "requests": 193,
+    "input": 914193,
+    "output": 46897,
+    "reasoning": 56414,
+    "cacheRead": 12957915,
+    "cacheWrite": 0
+  },
+  {
+    "day": "2026-12-15",
+    "model": "gpt-6.2-sol",
+    "provider": "openai",
+    "requests": 41,
+    "input": 238325,
+    "output": 14009,
+    "reasoning": 2631,
+    "cacheRead": 4452135,
+    "cacheWrite": 0
+  },
+  {
+    "day": "2026-12-15",
+    "model": "gpt-6.3-astra",
+    "provider": "openai",
+    "requests": 403,
+    "input": 910426,
+    "output": 118967,
+    "reasoning": 15446,
+    "cacheRead": 41325144,
+    "cacheWrite": 0
+  },
+  {
+    "day": "2026-12-16",
+    "model": "deepseek-v4.1-flash-free",
+    "provider": "opencode",
+    "requests": 56,
+    "input": 331994,
+    "output": 12629,
+    "reasoning": 24668,
+    "cacheRead": 1680000,
+    "cacheWrite": 0
+  },
+  {
+    "day": "2026-12-16",
+    "model": "gpt-6.3-astra",
+    "provider": "openai",
+    "requests": 227,
+    "input": 563894,
+    "output": 57258,
+    "reasoning": 13627,
+    "cacheRead": 34517093,
+    "cacheWrite": 0
+  },
+  {
+    "day": "2026-12-16",
+    "model": "nemotron-3.5-lightning-free",
+    "provider": "opencode",
+    "requests": 27,
+    "input": 65075,
+    "output": 2827,
+    "reasoning": 1158,
+    "cacheRead": 701184,
+    "cacheWrite": 0
   }
 ]
