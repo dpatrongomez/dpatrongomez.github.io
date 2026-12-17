@@ -2621,11 +2621,11 @@
     "day": "2026-12-16",
     "model": "deepseek-v4.1-flash-free",
     "provider": "opencode",
-    "requests": 56,
-    "input": 331994,
-    "output": 12629,
-    "reasoning": 24668,
-    "cacheRead": 1680000,
+    "requests": 197,
+    "input": 1041069,
+    "output": 51969,
+    "reasoning": 80268,
+    "cacheRead": 14806528,
     "cacheWrite": 0
   },
   {
@@ -2643,11 +2643,44 @@
     "day": "2026-12-16",
     "model": "nemotron-3.5-lightning-free",
     "provider": "opencode",
-    "requests": 27,
-    "input": 65075,
-    "output": 2827,
-    "reasoning": 1158,
-    "cacheRead": 701184,
+    "requests": 37,
+    "input": 121884,
+    "output": 4089,
+    "reasoning": 2093,
+    "cacheRead": 861696,
+    "cacheWrite": 0
+  },
+  {
+    "day": "2026-12-17",
+    "model": "deepseek-v4.1-flash-free",
+    "provider": "opencode",
+    "requests": 511,
+    "input": 3505598,
+    "output": 246483,
+    "reasoning": 287678,
+    "cacheRead": 50031488,
+    "cacheWrite": 0
+  },
+  {
+    "day": "2026-12-17",
+    "model": "gpt-6-luna",
+    "provider": "github-copilot",
+    "requests": 6,
+    "input": 18,
+    "output": 381,
+    "reasoning": 1214,
+    "cacheRead": 103196,
+    "cacheWrite": 31028
+  },
+  {
+    "day": "2026-12-17",
+    "model": "muse-ember-1.1-free",
+    "provider": "opencode",
+    "requests": 2,
+    "input": 13772,
+    "output": 235,
+    "reasoning": 304,
+    "cacheRead": 21608,
     "cacheWrite": 0
   }
 ]
