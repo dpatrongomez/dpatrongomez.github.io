@@ -545,11 +545,14 @@ const HOURGLASS_TRANSFORM = `translate(${(-384 * HOURGLASS_SCALE) / 2} -10.5) sc
     color: var(--text-muted);
   }
 
-  /* Una fila por modelo: etiqueta, barra y valor en la misma línea. */
+  /* Una fila por modelo: etiqueta, barra y valor en la misma línea. Las pistas
+     viven en la lista para que todas las filas compartan el ancho de la
+     etiqueta más larga y las barras arranquen alineadas a su lado. */
   .model-list {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
+    display: grid;
+    grid-template-columns: minmax(0, max-content) minmax(48px, 1fr) auto;
+    column-gap: var(--space-md);
+    row-gap: 12px;
     margin: 0;
     padding: 0;
     list-style: none;
@@ -557,9 +560,9 @@ const HOURGLASS_TRANSFORM = `translate(${(-384 * HOURGLASS_SCALE) / 2} -10.5) sc
 
   .model-row {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(90px, 2fr) auto;
+    grid-column: 1 / -1;
+    grid-template-columns: subgrid;
     align-items: center;
-    gap: var(--space-md);
   }
 
   .model-name {
@@ -595,12 +598,10 @@ const HOURGLASS_TRANSFORM = `translate(${(-384 * HOURGLASS_SCALE) / 2} -10.5) sc
     white-space: nowrap;
   }
 
-  /* En móvil la barra cede protagonismo al nombre del modelo para que quepa
-     completo, sin dejarla tan corta que quede despegada del texto. */
+  /* En móvil se aprieta el gap para que la barra conserve algo de recorrido. */
   @media (max-width: 600px) {
-    .model-row {
-      grid-template-columns: minmax(0, 1.6fr) minmax(48px, 1fr) auto;
-      gap: 10px;
+    .model-list {
+      column-gap: 10px;
     }
   }
 
