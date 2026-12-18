@@ -595,11 +595,11 @@ const HOURGLASS_TRANSFORM = `translate(${(-384 * HOURGLASS_SCALE) / 2} -10.5) sc
     white-space: nowrap;
   }
 
-  /* En móvil la barra fija y corta deja sitio al nombre del modelo, que es lo
-     que se quiere leer; el ancho del relleno sigue marcando la proporción. */
+  /* En móvil la barra cede protagonismo al nombre del modelo para que quepa
+     completo, sin dejarla tan corta que quede despegada del texto. */
   @media (max-width: 600px) {
     .model-row {
-      grid-template-columns: minmax(0, 1fr) 48px auto;
+      grid-template-columns: minmax(0, 1.6fr) minmax(48px, 1fr) auto;
       gap: 10px;
     }
   }
