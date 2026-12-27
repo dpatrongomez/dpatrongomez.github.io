@@ -47,11 +47,11 @@
     "day": "2026-12-27",
     "model": "big-pickle",
     "provider": "opencode",
-    "requests": 24,
-    "input": 70445,
-    "output": 4236,
-    "reasoning": 4401,
-    "cacheRead": 779520,
+    "requests": 34,
+    "input": 142606,
+    "output": 5289,
+    "reasoning": 5509,
+    "cacheRead": 1311488,
     "cacheWrite": 0
   }
 ]
